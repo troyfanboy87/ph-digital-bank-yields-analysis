@@ -1,0 +1,10 @@
+bank,product,advertised_rate_pct,rate_type,balance_cap_php,crediting,conditions,verified_as_of,source
+Maya Bank,Maya Savings,3.50,base,,daily,None for base rate; boosted rates up to ~15% require monthly spend missions and apply only up to 100000,2026-08-15,VERIFY IN APP
+Maya Bank,Maya Savings (boosted),15.00,conditional,100000,daily,Requires completing monthly spending missions; rate applies only up to cap,2026-08-15,VERIFY IN APP
+GoTyme Bank,Go Save,3.00,base,,daily,None,2026-08-15,VERIFY IN APP
+MariBank,Savings (ex-SeaBank),3.25,base,1000000,daily,Flat rate below 1M balance,2026-08-15,VERIFY IN APP
+Tonik Bank,Solo Stash,4.00,base,,daily,None,2026-08-15,VERIFY IN APP
+Tonik Bank,Group Stash,4.50,base,,daily,Requires joining/creating a group stash,2026-08-15,VERIFY IN APP
+OwnBank,Savings,3.80,base,,monthly,None,2026-08-15,VERIFY IN APP
+CIMB,UpSave,2.50,base,,daily,None for base; higher rates via promos,2026-08-15,VERIFY IN APP
+UNO Digital Bank,UNOReady,3.00,base,,monthly,3.5% if balance is 5000 and up,2026-08-15,VERIFY IN APP

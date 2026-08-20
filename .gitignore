@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints (in case you add notebooks later)
+.ipynb_checkpoints/
+
+# NOTE: outputs/ is intentionally NOT ignored — the README embeds the
+# charts, so they need to be committed for GitHub to display them.
